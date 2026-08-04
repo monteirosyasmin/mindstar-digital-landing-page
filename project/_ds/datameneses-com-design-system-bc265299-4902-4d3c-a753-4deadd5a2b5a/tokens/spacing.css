@@ -1,0 +1,10 @@
+:root{
+/* Base unit is exactly 4px. Every captured value is a multiple of 4. */
+--ds-space:4px;
+--space-xxs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:32px;
+--space-2xl:40px;--space-3xl:48px;--space-4xl:64px;--space-5xl:96px;--space-6xl:128px;--space-section:192px;
+/* The brand's canonical inline gap. */
+--ds-gap:24px;
+/* Band rhythm */
+--band-padding-y:96px;--band-padding-y-tight:64px;--band-padding-x:24px;--band-padding-x-mobile:16px;
+}

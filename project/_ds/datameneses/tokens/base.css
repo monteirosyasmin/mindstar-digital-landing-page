@@ -1,0 +1,7 @@
+*::selection{background:var(--ds-selection-bg);color:var(--ds-selection-fg)}
+html{color-scheme:dark;background:var(--surface-canvas)}
+html[data-theme="light"]{color-scheme:light}
+body{font-family:var(--ds-font-sans);font-feature-settings:var(--ds-font-features);color:var(--text-ink);background:var(--surface-canvas);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--text-link);text-decoration:underline;text-underline-offset:2px;transition:color var(--ds-duration-fast) var(--ds-ease)}
+a:hover{color:var(--text-link-hover)}
+code,pre,kbd,samp{font-family:var(--ds-font-mono);font-size:var(--text-code-size);line-height:var(--text-code-line)}

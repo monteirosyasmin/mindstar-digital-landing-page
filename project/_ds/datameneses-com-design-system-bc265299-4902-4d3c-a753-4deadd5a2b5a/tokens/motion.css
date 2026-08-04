@@ -1,0 +1,10 @@
+:root{
+/* Motion is an intentional addition — the source material documents no timing.
+   Keep it near-invisible: short, ease-out, opacity + 1-2px transform only. */
+--ds-ease:cubic-bezier(.4,0,.2,1); /* @kind other */
+--ds-ease-out:cubic-bezier(0,0,.2,1); /* @kind other */
+--ds-duration-instant:80ms; /* @kind other */
+--ds-duration-fast:150ms; /* @kind other */
+--ds-duration-medium:250ms; /* @kind other */
+--ds-transition:all var(--ds-duration-fast) var(--ds-ease);
+}

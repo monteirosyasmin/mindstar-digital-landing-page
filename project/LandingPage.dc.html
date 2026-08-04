@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><script src="./ds-base.js"></script><script src="./image-slot.js"></script></helmet>
+<div style="{{ frameStyle }}">
+<div style="min-height:100vh;background:#000000;font-family:var(--ds-font-sans);color:#f5f5f5;width:100%">
+
+<header ref="{{ headerRef }}" style="position:sticky;top:0;z-index:50;background:#000000cc;backdrop-filter:blur(12px);border-bottom:1px solid #1f1f1f;padding:14px clamp(20px,4vw,48px)">
+<div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:clamp(12px,2vw,28px)">
+<div style="display:flex;align-items:center;gap:8px"><img src="assets/mindstar-mark.png" alt="" style="width:24px;height:24px;object-fit:contain"><span style="font-size:17px;line-height:1;font-weight:600;letter-spacing:-0.77px;color:#f5f5f5">Mindstar Digital</span></div>
+<sc-if value="{{ isCompact }}" hint-placeholder-val="{{ false }}">
+<button aria-label="Abrir menu" onClick="{{ toggleMenu }}" style="margin-left:auto;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid #1f1f1f;background:transparent;cursor:pointer;flex-shrink:0">
+<div style="display:flex;flex-direction:column;gap:4px;width:16px">
+<span style="display:block;height:1.5px;background:#f5f5f5;width:100%"></span>
+<span style="display:block;height:1.5px;background:#f5f5f5;width:100%"></span>
+<span style="display:block;height:1.5px;background:#f5f5f5;width:100%"></span>
+</div>
+</button>
+</sc-if>
+<sc-if value="{{ notCompact }}" hint-placeholder-val="{{ true }}">
+<nav style="display:flex;align-items:center;gap:2px;flex:1;flex-wrap:wrap">
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="76px,34px">Serviços</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="84px,34px">Processo</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="60px,34px">Casos</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="74px,34px">Dúvidas</x-import>
+</nav>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavButton" signup="{{ true }}" onClick="{{ openWhatsApp }}" hint-size="140px,28px">Entrar em contato</x-import>
+</sc-if>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div style="max-width:1200px;margin:12px auto 0;display:flex;flex-direction:column;gap:4px;padding-top:12px;border-top:1px solid #1f1f1f">
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="100%,34px">Serviços</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="100%,34px">Processo</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="100%,34px">Casos</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavLink" hint-size="100%,34px">Dúvidas</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.NavButton" signup="{{ true }}" onClick="{{ openWhatsApp }}" style="margin-top:8px;width:100%;justify-content:center" hint-size="100%,36px">Entrar em contato</x-import>
+</div>
+</sc-if>
+</header>
+
+<section style="position:relative;overflow:hidden;padding:clamp(56px,9vw,120px) clamp(20px,4vw,48px) clamp(40px,6vw,72px)">
+<div aria-hidden="true" style="position:absolute;left:-10%;right:-10%;top:-10%;height:min(680px,90vh);background:var(--ds-gradient-mesh);opacity:0.4;filter:blur(72px);pointer-events:none"></div>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:min(700px,92vh);background:linear-gradient(to bottom,#000000 0%,transparent 24%,transparent 52%,#000000 94%);pointer-events:none"></div>
+<div style="position:relative;max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(20px,3vw,28px)">
+
+<h1 style="margin:0;font-size:clamp(36px,6.4vw,72px);line-height:1.04;font-weight:600;letter-spacing:-0.045em;color:#f5f5f5;text-wrap:balance">Tráfego pago com decisão orientada por dado.</h1>
+<p style="margin:0;max-width:640px;font-size:clamp(17px,2vw,20px);line-height:1.55;color:#c9c9c9;text-wrap:pretty">A Mindstar Digital gerencia campanhas de Meta Ads e monta a inteligência de dados por trás delas, para criadores e empresas que precisam de mais alcance, leads ou vendas de produtos digitais.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:8px">
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.Button" wide="{{ true }}" onClick="{{ openWhatsApp }}" hint-size="188px,48px">Entrar em contato</x-import>
+
+</div>
+
+</div>
+</section>
+
+<section style="padding:clamp(28px,4vw,40px) clamp(20px,4vw,48px);border-top:1px solid #1f1f1f;border-bottom:1px solid #1f1f1f;background:#0a0a0a">
+<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(20px,3vw,32px)">
+<div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Gestão</span>
+<span style="font-size:17px;line-height:24px;color:#e3e3e3">Contas de Meta Ads acompanhadas todos os dias, não só no relatório mensal.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Dados</span>
+<span style="font-size:17px;line-height:24px;color:#e3e3e3">Nossas decisões de investimento são impulsionadas por inteligência de dados.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Escopo</span>
+<span style="font-size:17px;line-height:24px;color:#e3e3e3">Alcance, geração de leads ou venda direta de produto digital.</span>
+</div>
+</div>
+</section>
+
+<section id="servicos" style="padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px)">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(24px,3vw,32px)">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:640px">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Serviços</span>
+<h2 style="margin:0;font-size:clamp(26px,3.6vw,40px);line-height:1.15;font-weight:600;letter-spacing:-0.04em;text-wrap:pretty">Duas frentes, uma operação só.</h2>
+<p style="margin:0;font-size:clamp(16px,1.8vw,18px);line-height:1.6;color:#c9c9c9;text-wrap:pretty">Tráfego sem dado vira gasto. Dado sem tráfego vira relatório parado. A gente entrega as duas coisas juntas.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(16px,2vw,24px)">
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.Card" eyebrow="TRÁFEGO PAGO" title="Gestão de Meta Ads." hint-size="100%,220px">
+<p style="margin:0;font-size:14px;line-height:20px;letter-spacing:-0.28px;color:#c9c9c9">Estrutura de campanha, criativos, segmentação e otimização de verba em Instagram e Facebook Ads, com ajuste contínuo em cima do que a conta está mostrando.</p>
+</x-import>
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.Card" eyebrow="INTELIGÊNCIA DE DADOS" title="Painel de decisão." hint-size="100%,220px">
+<p style="margin:0;font-size:14px;line-height:20px;letter-spacing:-0.28px;color:#c9c9c9">Os dados da campanha organizados num painel que responde uma pergunta: onde a próxima verba deve entrar. Sem planilha solta, sem métrica de vaidade.</p>
+</x-import>
+</div>
+</div>
+</section>
+
+<section id="processo" style="background:#f5f5f5;color:#0a0a0a;padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px)">
+<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,4vw,56px);align-items:start">
+<div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#5c5c5c">Como funciona</span>
+<h2 style="margin:0;font-size:clamp(26px,3.6vw,40px);line-height:1.15;font-weight:600;letter-spacing:-0.04em;color:#0a0a0a;text-wrap:pretty">Quatro etapas, do diagnóstico ao painel ativo.</h2>
+<p style="margin:0;font-size:clamp(16px,1.8vw,18px);line-height:1.6;color:#292929;text-wrap:pretty">A mesma sequência para quem está começando a anunciar e para quem já roda campanha e quer parar de decidir no escuro.</p>
+</div>
+<div style="display:flex;flex-direction:column;min-width:0">
+<div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #e0e0e0"><span style="font-family:var(--ds-font-mono);font-size:12px;line-height:24px;color:#5c5c5c">01</span><span style="font-size:16px;line-height:24px;color:#0a0a0a">Diagnóstico da conta e do objetivo</span></div>
+<div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #e0e0e0"><span style="font-family:var(--ds-font-mono);font-size:12px;line-height:24px;color:#5c5c5c">02</span><span style="font-size:16px;line-height:24px;color:#0a0a0a">Estrutura de campanha e criativos</span></div>
+<div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #e0e0e0"><span style="font-family:var(--ds-font-mono);font-size:12px;line-height:24px;color:#5c5c5c">03</span><span style="font-size:16px;line-height:24px;color:#0a0a0a">Painel de dados ligado à conta</span></div>
+<div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #e0e0e0;border-bottom:1px solid #e0e0e0"><span style="font-family:var(--ds-font-mono);font-size:12px;line-height:24px;color:#5c5c5c">04</span><span style="font-size:16px;line-height:24px;color:#0a0a0a">Otimização contínua de verba</span></div>
+</div>
+</div>
+</section>
+
+<section style="padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px);border-top:1px solid #1f1f1f">
+<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+<img src="assets/yasmin-photo.png" alt="Yasmin Monteiro" style="width:100%;max-width:200px;aspect-ratio:1;border-radius:999px;object-fit:cover;justify-self:center">
+<div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Quem cuida da sua conta</span>
+<h2 style="margin:0;font-size:clamp(26px,3.6vw,40px);line-height:1.15;font-weight:600;letter-spacing:-0.04em;text-wrap:pretty">Yasmin Monteiro.</h2>
+<p style="margin:0;font-size:clamp(16px,1.8vw,18px);line-height:1.6;color:#c9c9c9;text-wrap:pretty">Fundadora da Mindstar Digital. Pós-graduada em Marketing (Seneca Polytechnic, Canadá) e especialista em Redes Sociais (BrainStation, Canadá), com mais de três anos gerindo redes sociais e certificação da Meta como profissional de compra de mídia.</p>
+</div>
+</div>
+</section>
+
+<section id="casos" style="padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px)">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(24px,3vw,32px)">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:640px">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Caso</span>
+<h2 style="margin:0;font-size:clamp(26px,3.6vw,40px);line-height:1.15;font-weight:600;letter-spacing:-0.04em;text-wrap:pretty">Ebook "Da Rua às Urnas", da CP3.</h2>
+<p style="margin:0;font-size:clamp(16px,1.8vw,18px);line-height:1.6;color:#c9c9c9;text-wrap:pretty">A CP3, agência de campanhas eleitorais fundada por Carlos Sérgio Monteiro, precisava tirar o ebook do lançamento pontual e transformá-lo num produto de vendas recorrentes. Assumimos a gestão de tráfego pago, a segmentação de público e a distribuição de conteúdo nas redes sociais.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(24px,4vw,48px);align-items:center;background:#0a0a0a;border:1px solid #1f1f1f;border-radius:12px;padding:clamp(20px,3vw,32px)">
+<img src="assets/cp3-book-cover.png" alt="Capa do ebook Da Rua às Urnas, de Carlos Sérgio Monteiro" style="width:100%;max-width:200px;height:auto;border-radius:4px;display:block;justify-self:center">
+<div style="display:flex;flex-direction:column;gap:clamp(16px,2.4vw,24px);min-width:0">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:clamp(16px,2vw,24px);text-align:center;justify-items:center">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:var(--ds-font-mono);font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-0.02em;color:#f5f5f5">48</span><span style="font-size:13px;line-height:18px;color:#7d7d7d">vendas</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:var(--ds-font-mono);font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-0.02em;color:#f5f5f5">R$ 4.559</span><span style="font-size:13px;line-height:18px;color:#7d7d7d">faturamento</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:var(--ds-font-mono);font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-0.02em;color:#f5f5f5">2.4</span><span style="font-size:13px;line-height:18px;color:#7d7d7d">ROAS</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:var(--ds-font-mono);font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-0.02em;color:#f5f5f5">R$ 39</span><span style="font-size:13px;line-height:18px;color:#7d7d7d">custo médio por venda</span></div>
+</div>
+<p style="margin:0;font-size:14px;line-height:20px;color:#7d7d7d">Campanha ativa entre abril/2025 e abril/2026, com investimento total de R$ 1.873,34 e testes contínuos de criativos e públicos.</p>
+<div style="display:flex;align-items:center;gap:12px;padding-top:8px;border-top:1px solid #1f1f1f">
+<img src="assets/carlos-monteiro.png" alt="Carlos Monteiro" style="width:40px;height:40px;border-radius:999px;object-fit:cover">
+<span style="font-size:14px;line-height:20px;color:#c9c9c9">Carlos Monteiro, fundador da CP3</span>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="duvidas" style="padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px);border-top:1px solid #1f1f1f">
+<div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<span style="font-family:var(--ds-font-mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">Dúvidas</span>
+<div style="display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:17px;line-height:24px;font-weight:500;letter-spacing:-0.34px;color:#f5f5f5">Preciso já ter uma conta de anúncios rodando?</span>
+<span style="font-size:15px;line-height:22px;color:#c9c9c9">Não. A gente estrutura a conta do zero ou assume uma conta já existente.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:17px;line-height:24px;font-weight:500;letter-spacing:-0.34px;color:#f5f5f5">O painel de dados fica comigo?</span>
+<span style="font-size:15px;line-height:22px;color:#c9c9c9">Sim. O acesso é seu, você acompanha em tempo real, não só no relatório do fim do mês.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:17px;line-height:24px;font-weight:500;letter-spacing:-0.34px;color:#f5f5f5">Vocês fazem os criativos também?</span>
+<span style="font-size:15px;line-height:22px;color:#c9c9c9">Não produzimos o criativo diretamente. Analisamos os seus melhores conteúdos, entregamos briefings para melhorar as peças e acompanhamos a performance de cada criativo de forma constante.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:17px;line-height:24px;font-weight:500;letter-spacing:-0.34px;color:#f5f5f5">Qual o investimento mínimo em mídia?</span>
+<span style="font-size:15px;line-height:22px;color:#c9c9c9">Depende do objetivo e da conta. A gente define isso no diagnóstico, antes de qualquer proposta.</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="position:relative;overflow:hidden;padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px);border-top:1px solid #1f1f1f">
+<div aria-hidden="true" style="position:absolute;left:-10%;right:-10%;bottom:-30%;height:min(520px,80vh);background:var(--ds-gradient-mesh);opacity:0.3;filter:blur(72px);pointer-events:none"></div>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:min(540px,82vh);background:linear-gradient(to top,#000000 0%,transparent 34%,transparent 64%,#000000 96%);pointer-events:none"></div>
+<div style="position:relative;max-width:720px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(16px,2.4vw,24px)">
+<h2 style="margin:0;font-size:clamp(26px,3.6vw,40px);line-height:1.15;font-weight:600;letter-spacing:-0.04em;text-wrap:balance">Fale com a Mindstar Digital.</h2>
+<p style="margin:0;font-size:clamp(16px,1.8vw,18px);line-height:1.6;color:#c9c9c9">Conta o objetivo da campanha e a gente responde com os próximos passos.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+<x-import component-from-global-scope="GradientDesignSystem_bc2652.Button" wide="{{ true }}" onClick="{{ openWhatsApp }}" hint-size="188px,48px">Entrar em contato</x-import>
+</div>
+</div>
+</section>
+
+<footer style="background:#000000;border-top:1px solid #1f1f1f;padding:56px clamp(20px,4vw,48px)">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:8px;flex:1 1 200px;min-width:200px">
+<span style="font-family:var(--ds-font-sans);font-size:20px;line-height:1;font-weight:600;letter-spacing:-0.9px;color:#f5f5f5">Mindstar Digital</span>
+<span style="font-family:var(--ds-font-sans);font-size:13px;line-height:18px;color:#7d7d7d;max-width:240px">Tráfego pago com decisão orientada por dado.</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;flex:2 1 320px;max-width:280px">
+<sc-for list="{{ footerColumns }}" as="col" hint-placeholder-count="1">
+<div style="display:flex;flex-direction:column;gap:8px;min-width:0">
+<span style="font-family:var(--ds-font-mono);font-size:11px;line-height:16px;text-transform:uppercase;letter-spacing:1px;color:#7d7d7d">{{ col.label }}</span>
+<sc-for list="{{ col.links }}" as="link" hint-placeholder-count="2">
+<span style="font-family:var(--ds-font-sans);font-size:14px;line-height:20px;color:#c9c9c9">{{ link.label }}</span>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;device&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;desktop&quot;,&quot;options&quot;:[&quot;desktop&quot;,&quot;mobile&quot;],&quot;tsType&quot;:&quot;'desktop'|'mobile'&quot;}}">
+class Component extends DCLogic {
+  state = { isCompact: false, menuOpen: false };
+  headerRef = React.createRef();
+
+  componentDidMount() {
+    this.ro = new ResizeObserver(entries => {
+      const w = entries[0].contentRect.width;
+      const isCompact = w < 640;
+      this.setState(s => (s.isCompact === isCompact ? null : { isCompact, menuOpen: isCompact ? s.menuOpen : false }));
+    });
+    if (this.headerRef.current) this.ro.observe(this.headerRef.current);
+  }
+  componentWillUnmount() { if (this.ro) this.ro.disconnect(); }
+
+  renderVals() {
+    const device = this.props.device ?? 'desktop';
+    const frameStyle = device === 'mobile'
+      ? 'max-width:390px;margin:0 auto;box-shadow:0 0 0 1px #1f1f1f;overflow-x:hidden'
+      : 'width:100%';
+    return {
+      frameStyle,
+      headerRef: this.headerRef,
+      isCompact: this.state.isCompact,
+      notCompact: !this.state.isCompact,
+      menuOpen: this.state.isCompact && this.state.menuOpen,
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      openWhatsApp: () => {
+        window.open('https://wa.me/14379856659?text=Quero%20saber%20mais%20sobre%20a%20Mindstar!', '_blank');
+      },
+      footerColumns: [
+        { label: 'Contato', links: [{ label: 'yasmin@mindstardigital.com' }] },
+      ],
+    };
+  }
+}
+
+</script>
+</body>
+</html>

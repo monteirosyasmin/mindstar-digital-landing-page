@@ -1,0 +1,8 @@
+/* ── Webfonts ───────────────────────────────────────────────────────────────
+   SUBSTITUTION NOTICE: the brand faces "Compass Sans" and "Compass Mono" are
+   bespoke and no binaries were supplied with the source material. Per the
+   source's own substitution guidance we ship Inter (400/500/600) and
+   JetBrains Mono (400/500) from Google Fonts. Drop the real .woff2 files into
+   assets/fonts/ and replace this @import with @font-face rules to go native.
+   ────────────────────────────────────────────────────────────────────────── */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap");

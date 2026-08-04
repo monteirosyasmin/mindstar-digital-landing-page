@@ -1,0 +1,118 @@
+/* Dark is the default polarity of this system. The numeric ramps are
+   CONTRAST scales, not lightness scales: 100 sits closest to the canvas,
+   1000 is the furthest from it. Both polarities therefore share one set of
+   token names — flip the polarity with [data-theme="light"] on <html>. */
+:root{
+/* ── Gray scale (100 → 1000) · dark ──────────────────────────────────────── */
+--ds-gray-100:#0e0e0e;--ds-gray-200:#161616;--ds-gray-300:#1f1f1f;--ds-gray-400:#292929;--ds-gray-500:#5c5c5c;--ds-gray-600:#7d7d7d;--ds-gray-700:#a0a0a0;--ds-gray-800:#c9c9c9;--ds-gray-900:#e3e3e3;--ds-gray-1000:#f5f5f5;
+/* ── Blue ────────────────────────────────────────────────────────────────── */
+--ds-blue-100:#0a1526;--ds-blue-300:#0f3061;--ds-blue-700:#0072f5;--ds-blue-900:#4da3ff;--ds-blue-1000:#b3d9ff;
+/* ── Red ─────────────────────────────────────────────────────────────────── */
+--ds-red-100:#210808;--ds-red-300:#5c1a1c;--ds-red-700:#e5484d;--ds-red-900:#ff6166;--ds-red-1000:#ffcdce;
+/* ── Amber ───────────────────────────────────────────────────────────────── */
+--ds-amber-100:#231800;--ds-amber-300:#4f3500;--ds-amber-700:#f5a623;--ds-amber-900:#f9cb28;--ds-amber-1000:#ffe9b3;
+/* ── Purple ──────────────────────────────────────────────────────────────── */
+--ds-purple-100:#180d24;--ds-purple-300:#3a1f60;--ds-purple-700:#8e4ec6;--ds-purple-900:#bf7af0;--ds-purple-1000:#e2caf8;
+/* ── Teal ────────────────────────────────────────────────────────────────── */
+--ds-teal-100:#04201b;--ds-teal-300:#0c4a3e;--ds-teal-700:#2ee8b8;--ds-teal-900:#5cf2cd;--ds-teal-1000:#b6fbe9;
+/* ── Pink ────────────────────────────────────────────────────────────────── */
+--ds-pink-300:#5e1338;--ds-pink-700:#ff2d8a;--ds-pink-900:#ff7ab3;
+
+/* ── Semantic · brand ────────────────────────────────────────────────────── */
+--ds-primary:var(--ds-gray-1000);
+--ds-on-primary:#0a0a0a;
+
+/* ── Semantic · text ─────────────────────────────────────────────────────── */
+--text-ink:var(--ds-gray-1000);
+--text-body:var(--ds-gray-800);
+--text-mute:var(--ds-gray-600);
+--text-faint:var(--ds-gray-500);
+--text-on-primary:var(--ds-on-primary);
+--text-link:var(--ds-blue-900);
+--text-link-hover:var(--ds-blue-1000);
+
+/* ── Semantic · surface ──────────────────────────────────────────────────── */
+--surface-canvas:#000000;
+--surface-card:#0a0a0a;
+--surface-soft:var(--ds-gray-100);
+--surface-inset:var(--ds-gray-200);
+/* The polarity-flipped band: opposite of the canvas, whatever the canvas is. */
+--surface-ink:var(--ds-gray-1000);
+--surface-ink-inset:#ffffff;
+/* Terminals and code always stay dark, in both polarities. */
+--surface-code:#0a0a0a;
+--border-code:#252525;
+--text-code-fg:#e3e3e3;
+--text-code-dim:#7d7d7d;
+
+/* ── Semantic · border ───────────────────────────────────────────────────── */
+--border-hairline:var(--ds-gray-300);
+--border-strong:var(--ds-gray-500);
+--border-ink:#d4d4d4;
+--border-focus:var(--ds-blue-700);
+
+/* ── Semantic · status ───────────────────────────────────────────────────── */
+--status-success:var(--ds-teal-700);
+--status-error:var(--ds-red-700);--status-error-soft:var(--ds-red-300);--status-error-deep:var(--ds-red-1000);
+--status-warning:var(--ds-amber-700);--status-warning-soft:var(--ds-amber-300);--status-warning-deep:var(--ds-amber-1000);
+--status-info:var(--ds-blue-700);--status-info-soft:var(--ds-blue-300);
+
+/* ── Selection ───────────────────────────────────────────────────────────── */
+--ds-selection-bg:#f5f5f5;--ds-selection-fg:#0a0a0a;
+
+/* ── Brand gradient · the entire decorative system ───────────────────────── */
+--ds-gradient-develop-start:#007cf0;--ds-gradient-develop-end:#00dfd8;
+--ds-gradient-preview-start:#7928ca;--ds-gradient-preview-end:#ff0080;
+--ds-gradient-ship-start:#ff4d4d;--ds-gradient-ship-end:#f9cb28;
+--ds-gradient-develop:linear-gradient(90deg,var(--ds-gradient-develop-start),var(--ds-gradient-develop-end));
+--ds-gradient-preview:linear-gradient(90deg,var(--ds-gradient-preview-start),var(--ds-gradient-preview-end));
+--ds-gradient-ship:linear-gradient(90deg,var(--ds-gradient-ship-start),var(--ds-gradient-ship-end));
+/* The mesh: all three pairs collapsed into one atmospheric backdrop. Hero scale only. */
+--ds-gradient-mesh:radial-gradient(60% 80% at 18% 22%,rgba(0,124,240,.78) 0%,rgba(0,124,240,0) 62%),radial-gradient(52% 72% at 78% 18%,rgba(0,223,216,.7) 0%,rgba(0,223,216,0) 60%),radial-gradient(58% 78% at 62% 68%,rgba(255,0,128,.62) 0%,rgba(255,0,128,0) 62%),radial-gradient(48% 66% at 30% 76%,rgba(121,40,202,.6) 0%,rgba(121,40,202,0) 62%),radial-gradient(46% 62% at 88% 74%,rgba(249,203,40,.6) 0%,rgba(249,203,40,0) 60%),radial-gradient(44% 60% at 8% 62%,rgba(255,77,77,.46) 0%,rgba(255,77,77,0) 62%); /* @kind color */
+/* Halo behind a hero mark on black — the one glow this system allows. */
+--ds-halo:radial-gradient(closest-side,rgba(255,255,255,.42) 0%,rgba(255,255,255,.10) 55%,rgba(255,255,255,0) 100%); /* @kind color */
+/* Faint architectural grid for hero backdrops. */
+--ds-grid-line:#1c1c1c;
+}
+
+/* ── Light polarity ──────────────────────────────────────────────────────── */
+[data-theme="light"]{
+--ds-gray-100:#fafafa;--ds-gray-200:#f5f5f5;--ds-gray-300:#ebebeb;--ds-gray-400:#e0e0e0;--ds-gray-500:#a1a1a1;--ds-gray-600:#888888;--ds-gray-700:#6f6f6f;--ds-gray-800:#4d4d4d;--ds-gray-900:#2e2e2e;--ds-gray-1000:#171717;
+--ds-blue-100:#f0f7ff;--ds-blue-300:#d3e5ff;--ds-blue-700:#0070f3;--ds-blue-900:#0761d1;--ds-blue-1000:#053e8c;
+--ds-red-100:#fff0f0;--ds-red-300:#f7d4d6;--ds-red-700:#ee0000;--ds-red-900:#c50000;--ds-red-1000:#8b0000;
+--ds-amber-100:#fff8ed;--ds-amber-300:#ffefcf;--ds-amber-700:#f5a623;--ds-amber-900:#ab570a;--ds-amber-1000:#713f12;
+--ds-purple-100:#f9f1fe;--ds-purple-300:#d8ccf1;--ds-purple-700:#7928ca;--ds-purple-900:#4c2889;--ds-purple-1000:#2f1a54;
+--ds-teal-100:#eafff8;--ds-teal-300:#aaffec;--ds-teal-700:#50e3c2;--ds-teal-900:#29bc9b;--ds-teal-1000:#1a6f5c;
+--ds-pink-300:#ffd6e9;--ds-pink-700:#ff0080;--ds-pink-900:#eb367f;
+--ds-on-primary:#ffffff;
+/* Aliases are re-declared here, not inherited: a custom property resolves its
+   var() against the element that DECLARES it, so an alias left in :root would
+   keep pointing at the dark ramp inside a scoped light subtree. */
+--ds-primary:var(--ds-gray-1000);
+--text-ink:var(--ds-gray-1000);
+--text-body:var(--ds-gray-800);
+--text-mute:var(--ds-gray-600);
+--text-faint:var(--ds-gray-500);
+--text-on-primary:var(--ds-on-primary);
+--text-link:var(--ds-blue-700);
+--text-link-hover:var(--ds-blue-900);
+--surface-canvas:#ffffff;
+--surface-card:#ffffff;
+--surface-soft:var(--ds-gray-100);
+--surface-inset:var(--ds-gray-200);
+--surface-ink:var(--ds-gray-1000);
+--surface-ink-inset:#000000;
+--border-hairline:var(--ds-gray-300);
+--border-strong:var(--ds-gray-500);
+--border-ink:#333333;
+--border-focus:var(--ds-blue-700);
+--status-success:var(--ds-blue-700);
+--status-error:var(--ds-red-700);--status-error-soft:var(--ds-red-300);--status-error-deep:var(--ds-red-900);
+--status-warning:var(--ds-amber-700);--status-warning-soft:var(--ds-amber-300);--status-warning-deep:var(--ds-amber-900);
+--status-info:var(--ds-blue-700);--status-info-soft:var(--ds-blue-300);
+--ds-selection-bg:#171717;--ds-selection-fg:#f2f2f2;
+--ds-grid-line:#ebebeb;
+/* On white the mesh sits back; on black it needs more alpha to read at all. */
+--ds-gradient-mesh:radial-gradient(60% 80% at 18% 22%,rgba(0,124,240,.55) 0%,rgba(0,124,240,0) 62%),radial-gradient(52% 72% at 78% 18%,rgba(0,223,216,.5) 0%,rgba(0,223,216,0) 60%),radial-gradient(58% 78% at 62% 68%,rgba(255,0,128,.42) 0%,rgba(255,0,128,0) 62%),radial-gradient(48% 66% at 30% 76%,rgba(121,40,202,.4) 0%,rgba(121,40,202,0) 62%),radial-gradient(46% 62% at 88% 74%,rgba(249,203,40,.42) 0%,rgba(249,203,40,0) 60%),radial-gradient(44% 60% at 8% 62%,rgba(255,77,77,.3) 0%,rgba(255,77,77,0) 62%); /* @kind color */
+--ds-halo:radial-gradient(closest-side,rgba(0,0,0,.14) 0%,rgba(0,0,0,.04) 55%,rgba(0,0,0,0) 100%); /* @kind color */
+}

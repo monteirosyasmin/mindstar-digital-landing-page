@@ -1,0 +1,35 @@
+:root{
+/* ── Families ────────────────────────────────────────────────────────────── */
+--ds-font-sans:"Inter","Compass Sans",system-ui,-apple-system,sans-serif;
+--ds-font-mono:"JetBrains Mono","Compass Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,monospace;
+--ds-font-display-alt:"Space Grotesk","Inter",system-ui,sans-serif;
+--font-body:var(--ds-font-sans);
+--font-display:var(--ds-font-sans);
+--font-code:var(--ds-font-mono);
+--ds-font-features:"ss01","ss02","cv11";
+
+/* ── Weights · 600 is the display ceiling ────────────────────────────────── */
+--ds-weight-regular:400;--ds-weight-medium:500;--ds-weight-semibold:600;
+
+/* ── display-xl ──────────────────────────────────────────────────────────── */
+--text-display-xl-size:48px;--text-display-xl-weight:600;--text-display-xl-line:48px;--text-display-xl-tracking:-2.4px;
+/* ── display-lg ──────────────────────────────────────────────────────────── */
+--text-display-lg-size:32px;--text-display-lg-weight:600;--text-display-lg-line:40px;--text-display-lg-tracking:-1.28px;
+/* ── display-md ──────────────────────────────────────────────────────────── */
+--text-display-md-size:24px;--text-display-md-weight:600;--text-display-md-line:32px;--text-display-md-tracking:-0.96px;
+/* ── display-sm ──────────────────────────────────────────────────────────── */
+--text-display-sm-size:20px;--text-display-sm-weight:600;--text-display-sm-line:28px;--text-display-sm-tracking:-0.6px;
+/* ── body ────────────────────────────────────────────────────────────────── */
+--text-body-lg-size:18px;--text-body-lg-weight:400;--text-body-lg-line:28px;--text-body-lg-tracking:0px;
+--text-body-md-size:16px;--text-body-md-weight:400;--text-body-md-line:24px;--text-body-md-tracking:0px;
+--text-body-md-strong-weight:500;
+--text-body-sm-size:14px;--text-body-sm-weight:400;--text-body-sm-line:20px;--text-body-sm-tracking:-0.28px;
+--text-body-sm-strong-weight:500;
+/* ── caption / code ──────────────────────────────────────────────────────── */
+--text-caption-size:12px;--text-caption-weight:400;--text-caption-line:16px;--text-caption-tracking:0px;
+--text-caption-mono-size:12px;--text-caption-mono-line:16px;
+--text-code-size:13px;--text-code-weight:400;--text-code-line:20px;
+/* ── buttons ─────────────────────────────────────────────────────────────── */
+--text-button-md-size:14px;--text-button-md-weight:500;--text-button-md-line:20px;
+--text-button-lg-size:16px;--text-button-lg-weight:500;--text-button-lg-line:24px;
+}

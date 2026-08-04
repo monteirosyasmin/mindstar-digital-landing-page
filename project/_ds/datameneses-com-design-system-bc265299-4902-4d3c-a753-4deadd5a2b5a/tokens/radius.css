@@ -1,0 +1,13 @@
+:root{
+--radius-none:0px;
+--radius-xs:4px;
+--radius-sm:6px;   /* --ds-radius · base UI radius */
+--radius-md:8px;   /* --ds-marketing-radius · feature + template cards */
+--radius-lg:12px;
+--radius-xl:16px;
+--radius-pill-sm:64px;
+--radius-pill:100px;
+--radius-full:9999px;
+--ds-radius:var(--radius-sm);
+--ds-marketing-radius:var(--radius-md);
+}

@@ -1,0 +1,25 @@
+:root{
+/* Stacked shadows — multiple small offsets + an inset hairline ring.
+   Never a single heavy drop. On black, the ring carries almost all the work:
+   light separates surfaces where a drop shadow cannot. */
+--ds-ring:inset 0 0 0 1px #ffffff14; /* @kind shadow */
+--elevation-0:none;
+--elevation-1:inset 0 0 0 1px #ffffff14;
+--elevation-2:0px 1px 1px #00000052,inset 0 0 0 1px #ffffff14;
+--elevation-3:0px 2px 4px #00000052,0px 8px 8px -8px #0000005c,inset 0 0 0 1px #ffffff1a;
+--elevation-4:0px 2px 4px #00000052,0px 8px 16px -4px #0000005c,inset 0 0 0 1px #ffffff1f;
+--elevation-5:0px 1px 1px #00000052,0px 8px 16px -4px #0000005c,0px 24px 32px -8px #00000070,inset 0 0 0 1px #ffffff24;
+/* Elevation for surfaces sitting on the polarity-flipped ink band. */
+--elevation-on-ink:inset 0 0 0 1px #0000001f;
+--ds-focus-ring:0 0 0 2px #000000,0 0 0 4px #0072f5;
+}
+[data-theme="light"]{
+--ds-ring:inset 0 0 0 1px #00000014; /* @kind shadow */
+--elevation-1:inset 0 0 0 1px #00000014;
+--elevation-2:0px 1px 1px #00000005,0px 2px 2px #0000000a,inset 0 0 0 1px #00000014;
+--elevation-3:0px 2px 2px #0000000a,0px 8px 8px -8px #0000000a,inset 0 0 0 1px #00000014;
+--elevation-4:0px 2px 2px #0000000a,0px 8px 16px -4px #0000000a,inset 0 0 0 1px #00000014;
+--elevation-5:0px 1px 1px #00000005,0px 8px 16px -4px #0000000a,0px 24px 32px -8px #0000000f,inset 0 0 0 1px #00000014;
+--elevation-on-ink:inset 0 0 0 1px #ffffff1f;
+--ds-focus-ring:0 0 0 2px #ffffff,0 0 0 4px #0070f3;
+}

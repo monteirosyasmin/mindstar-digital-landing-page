@@ -1,0 +1,13 @@
+:root{
+--ds-page-width:1400px;
+--ds-page-width-legacy:1200px;
+--ds-header-height:64px;
+--ds-form-height:40px;
+--ds-form-small-height:32px;
+--ds-form-large-height:48px;
+--ds-nav-button-height:28px;
+--ds-breakpoint-mobile:600px;
+--ds-breakpoint-tablet:960px;
+--ds-breakpoint-desktop:1200px;
+--ds-breakpoint-wide:1400px;
+}
